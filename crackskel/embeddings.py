@@ -1,7 +1,7 @@
 """Frozen ResNet-50 features for the image classifiers.
 
 "resnet" is the whole crop, resized and padded to 224 x 224 pixels. "center" is the standard
-torchvision center crop, a control that the paper does not report.
+torchvision center crop, a control reported in Table S2.
 """
 import json
 from pathlib import Path
