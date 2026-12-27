@@ -1,0 +1,18 @@
+# images, model weights and new results stay local
+datasets/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.safetensors
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+{
+  "checkpoint": "checkpoints/crack500_unet.pt",
+  "checkpoint_sha256": "14d0bba2a8a7abd1e937d967244fbb053d78f9a66fa7c9fa5b90733d2defe5f7",
+  "base_channels": 64,
+  "image_size": 512,
+  "probability_threshold": 0.35,
+  "threshold_source": "highest mean Dice on the Crack500 validation split"
+}

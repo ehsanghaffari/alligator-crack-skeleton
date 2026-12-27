@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper and this repository.
+type: software
+title: Alligator cracking and crack skeleton connectivity
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Ghaffari
+    given-names: Ehsan
+    affiliation: Department of Civil Engineering, Montana State University
+  - family-names: Wang
+    given-names: Kelvin C. P.
+    affiliation: Department of Civil Engineering, Montana State University
+keywords:
+  - pavement distress
+  - alligator cracking
+  - crack segmentation
+  - skeleton
+preferred-citation:
+  type: unpublished
+  title: Identifying alligator cracking in pavement images using crack skeleton connectivity
+  authors:
+    - family-names: Ghaffari
+      given-names: Ehsan
+    - family-names: Wang
+      given-names: Kelvin C. P.
+  year: 2026

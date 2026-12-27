@@ -1,0 +1,7 @@
+# Only for the scripts in experiments/. The paper used PyTorch 2.11.0 with CUDA 12.8:
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+-r requirements.txt
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.14.1
+huggingface-hub==1.33.0
